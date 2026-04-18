@@ -1,0 +1,76 @@
+---
+title: Reactor Control Dynamics
+description: Learn how operators maintain a stable, critical reactor
+criticality: intermediate
+---
+
+# Reactor Control Dynamics
+
+## Criticality Control
+
+Maintaining a reactor at **criticality** ($k = 1$) requires precise balance:
+
+- If $k$ is greater than 1: neutron population grows exponentially (dangerous)
+- If $k = 1$: population is constant (steady-state)
+- If $k$ is less than 1: neutron population decays (reactor shuts down)
+
+The **multiplication period** $T$ is:
+
+$$
+\frac{dn}{dt} = \frac{k - 1}{l} n(t)
+$$
+
+where $\ell$ is the mean neutron generation time and $n(t)$ is neutron population.
+
+## Control Rods
+
+**Control rods** are the primary tool for reactor control. They contain strong neutron absorbers (e.g., boron-10, cadmium) and are inserted or withdrawn to adjust $k$.
+
+- **Insertion**: absorbs neutrons, reduces $k$ toward subcritical
+- **Withdrawal**: reduces absorption, increases $k$ toward supercritical
+- **Position**: continuously adjusted to maintain $k \approx 1$
+
+Reactivity is often expressed in **dollars** or **cents**:
+
+$$
+\rho = \frac{k - 1}{k \cdot \beta_{\text{eff}}}
+$$
+
+where $\beta_{\text{eff}}$ is the effective delayed neutron fraction.
+
+## Delayed Neutrons
+
+~0.65% of neutrons are emitted not immediately after fission, but seconds to minutes later (via beta decay of fission products). These **delayed neutrons** are crucial for control stability—without them, the reactor would respond instantaneously and be uncontrollable.
+
+## SCRAM (Safety Control Rod Axe Man)
+
+**SCRAM** is the emergency shutdown procedure:
+
+1. All control rods drop into the core simultaneously
+2. Neutron population collapses within seconds
+3. Reactor transitions to subcritical state
+
+The term originates from early reactor safety protocols; "axe man" would literally cut the rope holding rods, dropping them.
+
+## Temperature Coefficient
+
+The **temperature coefficient** is the change in reactivity per degree of temperature change:
+
+$$
+\alpha = \frac{d\rho}{dT}
+$$
+
+- **Negative coefficient** (desired): higher temperature reduces $k$ (self-regulating)
+- **Positive coefficient** (risky): higher temperature increases $k$ (instability)
+
+## Summary
+
+- Criticality is maintained by adjusting neutron absorption
+- Control rods are the primary shutdown mechanism
+- Delayed neutrons provide control authority
+- SCRAM is the emergency shutdown
+- Negative temperature coefficient enhances stability
+
+---
+
+**Previous:** [Neutron Lifecycle](/docs/neutron-lifecycle) | **Next:** [Moderators & Absorption](/docs/moderators)

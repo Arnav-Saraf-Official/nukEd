@@ -1,0 +1,112 @@
+---
+title: Safety & SCRAM Systems
+description: Explore nuclear reactor safety mechanisms and emergency procedures
+criticality: intermediate
+---
+
+# Safety & SCRAM Systems
+
+## Defense in Depth
+
+Modern reactors employ **defense in depth**—multiple independent safety layers:
+
+1. **Prevention**: design to prevent accidents (negative temperature coefficient, negative void coefficient)
+2. **Detection & Control**: sensors and automatic systems to prevent escalation
+3. **Mitigation**: engineered safety systems (emergency cooling, containment)
+4. **Emergency Response**: off-site coordination and evacuation planning
+
+Each layer must fail independently for a serious accident to occur.
+
+## Emergency Shutdown: SCRAM
+
+**SCRAM** (Safety Control Rod Axe Man) is the emergency shutdown procedure:
+
+- All control rods drop into the core via gravity
+- Occurs within 1–2 seconds
+- Reduces neutron multiplication factor $k$ below 0.99
+
+SCRAM is triggered by:
+- High reactor power (setpoint ~110% nominal)
+- High pressurizer pressure (PWR)
+- Low reactor water level (BWR)
+- Low heat removal capacity
+- Manual command
+
+The **scram time** is carefully measured; typical targets are less than 2 seconds.
+
+## Passive Safety Features
+
+Modern reactors incorporate **passive safety**—systems that work without power or operator action:
+
+- **Natural circulation**: decay heat flows up through core, cools at surface
+- **Gravity-driven cooling**: water tanks feed coolant by gravity
+- **Convection**: air circulation cools containment
+- **Isolation**: backflow-prevention valves trap water in core
+
+These reduce dependence on active pumps and reduce accident sequences.
+
+## Containment Structure
+
+The reactor core is surrounded by multiple barriers:
+
+1. **Fuel matrix**: retains most fission products
+2. **Cladding**: metal tube around fuel pellets
+3. **Primary system**: reactor vessel and piping
+4. **Containment building**: reinforced structure, ~1 m thick steel-reinforced concrete
+
+Fission products must breach all barriers to reach the environment.
+
+## Decay Heat
+
+After shutdown, fission products continue to decay, releasing ~7% of operating power initially (decaying over days/weeks). This **decay heat** must be removed to prevent fuel melting.
+
+Decay heat removal is typically handled by:
+- **Residual Heat Removal (RHR)** pumps
+- **Natural circulation** (passive systems in modern designs)
+
+## Accident Analysis: Loss of Coolant Accident (LOCA)
+
+A LOCA occurs if primary coolant is lost (e.g., pipe rupture). Response sequence:
+
+1. **Detection**: pressure drops, core temperature rises
+2. **SCRAM**: automatic (within seconds)
+3. **Emergency Cooling Injection (ECI)**: high-pressure pumps inject water
+4. **Low-pressure ECI**: lower-pressure pumps (after depressurization)
+5. **Sump circulation**: long-term cooling from containment sump
+
+Modern PWR/BWRs are designed to withstand a double-ended guillotine pipe break.
+
+## Regulatory Standards
+
+Reactors are designed to meet:
+
+- **Single Failure Criterion**: no single failure disables safety
+- **Independence**: safety systems do not share components
+- **Testability**: all safety systems can be tested while operating
+- **Reliability**: quantitative reliability targets (e.g., unavailability &lt; 10⁻⁴ per year)
+
+## Summary
+
+- Defense in depth: multiple independent safety layers
+- SCRAM provides rapid shutdown
+- Passive systems reduce operator burden
+- Containment isolates fission products
+- Decay heat removal is critical
+- Modern reactors employ redundancy and independence
+- Regulatory oversight ensures comprehensive safety culture
+
+---
+
+**Previous:** [Moderators & Absorption](/docs/moderators)
+
+**End of Learning Path**
+
+This concludes the introductory curriculum. For further study, consult introductory nuclear engineering texts such as *Introduction to Nuclear Engineering* (Lamarsh & Baratta) or online courses from universities and the IAEA.
+
+---
+
+## Content Guidelines
+
+All material on this site is **educational only**. This curriculum is designed to help students understand nuclear physics concepts, not to provide actionable technical details for weaponization or unauthorized reactor operation.
+
+**Safety**: Always prioritize operational safety. Real reactor decisions must involve licensed operators and regulatory compliance.

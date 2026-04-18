@@ -1,0 +1,57 @@
+---
+title: Binding Energy & Fission
+description: Explore nuclear binding energy and how fission releases energy
+criticality: beginner
+---
+
+# Binding Energy & Fission
+
+## Mass Defect and Binding Energy
+
+When nucleons (protons and neutrons) combine to form a nucleus, the resulting mass is slightly less than the sum of individual masses. This difference is the **mass defect**:
+
+$$
+\Delta m = Z m_p + N m_n - M_{\text{nucleus}}
+$$
+
+By Einstein's mass-energy equivalence, this converts to **binding energy**:
+
+$$
+E_B = \Delta m \cdot c^2
+$$
+
+Binding energy per nucleon is highest for iron-56 and decreases for very light and very heavy nuclei.
+
+## Fission
+
+**Fission** is the splitting of a heavy nucleus into two lighter fragments, typically induced by a neutron collision.
+
+For fissile nuclei like ${}^{235}\text{U}$:
+
+- A slow (thermal) neutron is absorbed
+- The nucleus becomes unstable and splits
+- Two fragments are released, carrying ~200 MeV of kinetic energy
+- 2–3 neutrons are emitted on average
+
+This chain reaction can become self-sustaining if the neutron multiplication factor $k \geq 1$.
+
+## Energy Release
+
+The energy released per fission comes from the difference in binding energy:
+
+$$
+E_{\text{released}} = (E_B^{\text{fragments}} - E_B^{\text{initial}}) \approx 200 \text{ MeV}
+$$
+
+This energy heats the reactor fuel and can be converted to electricity.
+
+## Key Concepts
+
+- Binding energy peaks at iron; heavy nuclei are prone to fission
+- Fission releases ~200 MeV per event
+- Neutron multiplication: $k = \frac{\text{neutrons in gen } n+1}{\text{neutrons in gen } n}$
+- $k < 1$: subcritical; $k = 1$: critical; $k > 1$: supercritical
+
+---
+
+**Previous:** [Atomic Basics](/docs/atomic-basics) | **Next:** [Neutron Lifecycle](/docs/neutron-lifecycle)

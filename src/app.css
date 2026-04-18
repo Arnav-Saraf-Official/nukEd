@@ -1,0 +1,141 @@
+@import 'tailwindcss';
+
+@import '@fontsource/lato/100.css';
+@import '@fontsource/lato/300.css';
+@import '@fontsource/lato/400.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/jetbrains-mono/400.css';
+
+@theme {
+	/* Core palette */
+	--color-bg-void: #000000;
+	--color-bg-content: #111111;
+	--color-bg-surface: #1a1a1a;
+	--color-bg-elevated: #222222;
+
+	/* Nuclear spectrum */
+	--color-orange: #ff6b2b;
+	--color-red: #e8221a;
+	--color-yellow: #f5c518;
+	--color-cherenkov: #00cfff;
+	--color-cherenkov-dim: #007fa3;
+
+	/* Neutron colors */
+	--color-neutron-fast: #e8221a;
+	--color-neutron-thermal: #00cfff;
+
+	/* Text */
+	--color-text-primary: #f0ede8;
+	--color-text-secondary: #9a9690;
+	--color-text-dim: #4a4845;
+
+	/* Hero overlay */
+	--color-hero-overlay: rgba(0, 0, 0, 0.52);
+
+	/* Glow effects */
+	--glow-orange: 0 0 24px rgba(255, 107, 43, 0.6);
+	--glow-cherenkov: 0 0 24px rgba(0, 207, 255, 0.5);
+	--glow-red: 0 0 24px rgba(232, 34, 26, 0.6);
+}
+
+/* Base variables for non-tailwind usage if needed */
+:root {
+	--bg-void: var(--color-bg-void);
+	--bg-content: var(--color-bg-content);
+	--bg-surface: var(--color-bg-surface);
+	--bg-elevated: var(--color-bg-elevated);
+	--orange: var(--color-orange);
+	--red: var(--color-red);
+	--yellow: var(--color-yellow);
+	--cherenkov: var(--color-cherenkov);
+	--cherenkov-dim: var(--color-cherenkov-dim);
+	--text-primary: var(--color-text-primary);
+	--text-secondary: var(--color-text-secondary);
+	--text-dim: var(--color-text-dim);
+	--hero-overlay: var(--color-hero-overlay);
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	scroll-behavior: smooth;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	background-color: var(--bg-void);
+	color: var(--text-primary);
+	font-family: 'Inter', sans-serif;
+	font-size: 16px;
+	line-height: 1.6;
+	overflow-x: hidden;
+}
+
+/* Typography scale */
+.font-display {
+	font-family: 'Lato', sans-serif;
+}
+
+.font-mono {
+	font-family: 'JetBrains Mono', monospace;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: 'Lato', sans-serif;
+	font-weight: 300;
+	letter-spacing: 0.04em;
+	line-height: 1.15;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+	width: 6px;
+}
+::-webkit-scrollbar-track {
+	background: var(--bg-void);
+}
+::-webkit-scrollbar-thumb {
+	background: #2a2a2a;
+	border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+	background: var(--orange);
+}
+
+/* Selection */
+::selection {
+	background: rgba(255, 107, 43, 0.25);
+	color: var(--text-primary);
+}
+
+/* Utility: glow text */
+.glow-orange {
+	text-shadow: var(--glow-orange);
+}
+.glow-cherenkov {
+	text-shadow: var(--glow-cherenkov);
+}
+
+/* Utility: thin divider */
+.divider {
+	border: none;
+	border-top: 1px solid #1e1e1e;
+}
+
+/* Content sections sit on off-black */
+.content-section {
+	background-color: var(--bg-content);
+}

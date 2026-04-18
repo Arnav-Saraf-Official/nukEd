@@ -1,0 +1,68 @@
+---
+title: Neutron Lifecycle
+description: Track the journey of neutrons in a nuclear reactor
+criticality: intermediate
+---
+
+# Neutron Lifecycle
+
+## The Four-Factor Formula
+
+Reactor theory describes neutron population via the **four-factor formula**:
+
+$$
+k = \eta \cdot f \cdot \epsilon \cdot p
+$$
+
+where:
+- $\eta$ (**eta**): neutrons produced per absorption in fuel
+- $f$: thermal utilization (fraction of absorptions in fuel vs. moderator/poison)
+- $\epsilon$ (**epsilon**): fast fission factor (extra fissions from fast neutrons)
+- $p$: resonance escape probability (fraction of neutrons that avoid resonance absorption)
+
+For a reactor to be **critical**, $k = 1$.
+
+## Neutron States
+
+A neutron can exist in several states:
+
+1. **Fast neutrons** (~1 MeV): just emitted from fission
+2. **Resonance region** (eV to keV): prone to capture by non-fissile nuclei
+3. **Thermal neutrons** (~0.025 eV at room temperature): most likely to cause fission in U-235
+
+## Moderation
+
+**Moderation** slows fast neutrons to thermal speeds through elastic collisions with light nuclei (e.g., hydrogen, carbon, deuterium).
+
+Moderation efficiency is characterized by the **logarithmic energy decrement** per collision:
+
+$$
+\xi = 1 - \frac{(A-1)^2}{2A} \ln\left(\frac{A+1}{A-1}\right)
+$$
+
+where $A$ is the mass number of the moderator. Hydrogen ($A=1$) is most efficient.
+
+## Absorption and Leakage
+
+Neutrons are lost via:
+- **Absorption**: captured by fuel (fission or radiative), moderator, or control rods
+- **Leakage**: escape the reactor boundary
+
+The diffusion equation governs neutron distribution:
+
+$$
+\nabla^2 \phi - \frac{\phi}{L^2} = -\frac{\nu \Sigma_f}{D} \phi
+$$
+
+where $L$ is the **diffusion length** and $D$ the **diffusion coefficient**.
+
+## Summary
+
+- Neutron lifecycle: birth → thermalization → migration → capture
+- Four-factor formula predicts criticality
+- Moderation is essential for slowing fast neutrons
+- Absorption and leakage compete with fission
+
+---
+
+**Previous:** [Binding Energy & Fission](/docs/binding-energy) | **Next:** [Reactor Control Dynamics](/docs/reactor-control)

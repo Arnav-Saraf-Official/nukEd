@@ -1,0 +1,47 @@
+---
+title: Atomic Basics
+description: Understand protons, neutrons, and the structure of atoms
+criticality: beginner
+---
+
+
+# Atomic Basics
+
+## Introduction
+
+All matter is made of atoms. An atom consists of:
+
+- **Protons** (positively charged, in the nucleus)
+- **Neutrons** (electrically neutral, in the nucleus)
+- **Electrons** (negatively charged, orbiting the nucleus)
+
+The **atomic number** ($Z$) is the number of protons. The **mass number** ($A$) is the sum of protons and neutrons:
+
+$$A = Z + N$$
+
+where $N$ is the neutron number.
+
+## Isotopes
+
+Isotopes are atoms of the same element (same $Z$) but with different numbers of neutrons (different $N$).
+
+For example:
+- **Carbon-12**: $Z = 6$, $N = 6$, stable
+- **Carbon-14**: $Z = 6$, $N = 8$, radioactive
+
+## Nuclear Binding
+
+The nucleus is held together by the **strong nuclear force**, which overcomes the electromagnetic repulsion of protons. The energy required to disassemble a nucleus is called the **binding energy**.
+
+Heavier nuclei (like uranium) have weaker binding per nucleon, making them more prone to fission.
+
+## Summary
+
+- Atoms are made of protons, neutrons, and electrons
+- Isotopes have the same $Z$ but different $N$
+- Binding energy varies with nucleus size
+- Heavy nuclei can undergo fission
+
+---
+
+**Next:** [Binding Energy & Fission](/docs/binding-energy)

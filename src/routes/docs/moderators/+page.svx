@@ -1,0 +1,77 @@
+---
+title: Moderators & Absorption
+description: Understand neutron slowing and parasitic absorption
+criticality: intermediate
+---
+
+# Moderators & Absorption
+
+## Moderation Efficiency
+
+A good neutron moderator must:
+
+1. **Slow neutrons efficiently** with few collisions
+2. **Absorb few neutrons** (low cross-section)
+3. Be chemically and physically compatible with reactor design
+
+Common moderators include:
+
+| Moderator | $\xi$ | Cross-Section (barns) | Notes |
+|-----------|-------|----------------------|-------|
+| Hydrogen (H) | 1.0 | 82 (scattering) | Most efficient; high absorption |
+| Deuterium (D₂O) | 0.725 | 0.5 (scattering) | Excellent; higher cost |
+| Carbon (C) | 0.158 | 4.7 (scattering) | Slow moderation; very low absorption |
+| Beryllium (Be) | 0.209 | 7.6 (scattering) | Toxic; limited use |
+
+The **average number of collisions** to thermalize from 1 MeV is:
+
+$$
+n = \frac{\ln(E_0 / E_f)}{\xi}
+$$
+
+For hydrogen, ~18 collisions; for carbon, ~100+ collisions.
+
+## Parasitic Absorption
+
+**Parasitic absorption** occurs when neutrons are captured by materials other than fuel:
+
+- **Moderator absorption**: neutrons lost to the moderator instead of fuel
+- **Control rod absorption**: intentional, to adjust $k$
+- **Fission product absorption**: buildup over time (fission products are neutron-absorbers)
+- **Structural absorption**: stainless steel, water, etc.
+
+Fission products accumulate and create a "neutron poison." Notable poisons include:
+
+- ${}^{135}\text{Xe}$ (xenon-135): extremely high cross-section (~$2.6 \times 10^6$ barns)
+- ${}^{149}\text{Sm}$ (samarium-149): high cross-section (~$4 \times 10^4$ barns)
+
+The **xenon effect** can limit reactor restart after shutdown.
+
+## Cross-Section and Resonance
+
+Neutron-nucleus interaction probability is characterized by the **cross-section** $\sigma$ (measured in barns; 1 barn = $10^{-24}$ cm²).
+
+Cross-sections vary dramatically with neutron energy:
+
+- **Thermal neutrons** in U-235: $\sigma_f \approx 580$ barns (fission), $\sigma_a \approx 680$ barns (total)
+- **Fast neutrons** in U-235: $\sigma_f \approx 1$ barn (fission)
+- **Resonance region**: sharp peaks in absorption, especially for U-238
+
+The **resonance escape probability** $p$ accounts for neutrons that avoid these peaks.
+
+## Thermal vs. Fast Reactors
+
+- **Thermal reactors** (PWR, BWR, CANDU): use moderation to slow neutrons; lower enrichment required; easier to control
+- **Fast reactors** (LMFBR): no moderation; rely on fast neutron fission; higher enrichment; breed fissile material
+
+## Summary
+
+- Moderation is essential; efficiency vs. absorption trade-off
+- Parasitic absorption limits neutron budget
+- Cross-sections vary sharply with energy
+- Fission products accumulate, increasing reactivity swings
+- Thermal vs. fast reactors have different control and economic characteristics
+
+---
+
+**Previous:** [Reactor Control Dynamics](/docs/reactor-control) | **Next:** [Safety & SCRAM Systems](/docs/safety-systems)
