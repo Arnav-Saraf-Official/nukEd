@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="../favicon.svg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="text-scale" content="scale" />
+		<link href="../_app/immutable/entry/start.CrAsjx9z.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BG3-VoTf.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/DzMYhT_X.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/app.Dl8bkqO-.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BcgnSMxp.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/DXLwiZ0H.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/0.7FkaSYMi.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/3.D9R-7seK.js" rel="modulepreload">
+		<!--193npg9--><meta name="description" content="Interactive Monte Carlo neutron transport simulator"/><!----><title>Nuclear Reactor Simulator</title>
+		<link href="../_app/immutable/assets/0.9nbKRAkK.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/3.DA3LC-TL.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents"><!--[--><!--[0--><!--[--><!--[-1--><!--]--><!----> <!--[--><div class="bg-base-900 flex h-screen w-full flex-col"><header class="border-nuclear-orange/30 bg-base-900/80 relative z-10 border-b p-4 shadow-[0_4px_20px_rgba(255,90,0,0.15)] backdrop-blur-md"><h1 class="font-inter text-nuclear-orange text-2xl font-bold drop-shadow-[0_0_8px_rgba(255,90,0,0.8)]">Interactive Simulator</h1> <p class="font-lato text-plasma-yellow/80 text-sm">Monte Carlo neutron transport simulation</p></header> <div class="flex-1 overflow-hidden"><div class="sim-wrap svelte-1c3yjpf"><canvas class="sim-canvas svelte-1c3yjpf" aria-label="Nuclear reaction simulation canvas"></canvas> <div class="overlay svelte-u9jejs" aria-label="Simulator controls"><div class="panel svelte-u9jejs"><div class="panel-head svelte-u9jejs"><span class="panel-title svelte-u9jejs">REACTOR CONTROLS</span> <div class="status-dot svelte-u9jejs" title="Paused"></div></div> <div class="keff-block svelte-u9jejs"><div class="keff-row svelte-u9jejs"><span class="keff-label svelte-u9jejs">k-effective</span> <span class="keff-value svelte-u9jejs" style="color:#00cfff">0.000</span></div> <div class="keff-bar-track svelte-u9jejs"><div class="keff-bar-fill svelte-u9jejs" style="width:0%; background:#00cfff; box-shadow: 0 0 8px #00cfff55;"></div> <div class="keff-bar-critical-line svelte-u9jejs" title="k=1.0 (critical)"></div></div> <div class="keff-sublabels svelte-u9jejs"><span style="color:rgba(154,150,144,0.5)" class="svelte-u9jejs">0</span> <span style="color:#00cfff;font-size:0.58rem" class="svelte-u9jejs">SUBCRITICAL</span> <span style="color:rgba(154,150,144,0.5)" class="svelte-u9jejs">2</span></div></div> <div class="divider svelte-u9jejs"></div> <div class="section-label svelte-u9jejs">Fuel</div> <div class="ctrl-group svelte-u9jejs"><label class="ctrl-label svelte-u9jejs" for="fuel-select">Isotope</label> <select id="fuel-select" class="ctrl-select svelte-u9jejs"><option value="U235" class="svelte-u9jejs" selected="">U-235 (highly fissile)</option><option value="U238" class="svelte-u9jejs">U-238 (fertile)</option><option value="Pu239" class="svelte-u9jejs">Pu-239 (highly fissile)</option><option value="MOX" class="svelte-u9jejs">MOX (U235 + Pu239 blend)</option></select></div> <div class="ctrl-group svelte-u9jejs"><label class="ctrl-label svelte-u9jejs" for="fuel-count">Fuel atoms <span class="badge svelte-u9jejs">25</span></label> <input id="fuel-count" class="ctrl-slider svelte-u9jejs" type="range" min="5" max="250" step="1" value="25"/></div> <div class="divider svelte-u9jejs"></div> <div class="section-label svelte-u9jejs">Absorber / Control</div> <div class="ctrl-group svelte-u9jejs"><label class="ctrl-label svelte-u9jejs" for="abs-select">Material</label> <select id="abs-select" class="ctrl-select svelte-u9jejs"><option value="None" class="svelte-u9jejs">None</option><option value="B11" class="svelte-u9jejs" selected="">Boron-11 (σ ≈ 767 b)</option><option value="C12" class="svelte-u9jejs">Carbon-12 (σ ≈ 3.5 b)</option><option value="Mn55" class="svelte-u9jejs">Mn-55 (σ ≈ 13 b)</option><option value="Pb" class="svelte-u9jejs">Lead (σ ≈ 0.17 b)</option></select></div> <!--[0--><div class="ctrl-group svelte-u9jejs"><label class="ctrl-label svelte-u9jejs" for="abs-count">Absorber atoms <span class="badge svelte-u9jejs">10</span></label> <input id="abs-count" class="ctrl-slider absorber svelte-u9jejs" type="range" min="0" max="40" step="1" value="10"/></div><!--]--> <div class="divider svelte-u9jejs"></div> <div class="section-label svelte-u9jejs">Moderator Temperature</div> <div class="ctrl-group svelte-u9jejs"><label class="ctrl-label svelte-u9jejs" for="temp-slider">Temperature <span class="badge temp-badge svelte-u9jejs">1.0 T — Nominal</span></label> <input id="temp-slider" class="ctrl-slider temp svelte-u9jejs" type="range" min="0.1" max="3.0" step="0.1" value="1"/> <div class="temp-axis svelte-u9jejs"><span class="svelte-u9jejs">Cool</span> <span class="svelte-u9jejs">Nominal</span> <span class="svelte-u9jejs">Hot</span></div></div> <div class="divider svelte-u9jejs"></div> <div class="btn-row svelte-u9jejs"><button class="btn scan svelte-u9jejs" id="btn-scan" title="Fire a single neutron into the core">⚡ Scan</button> <button class="btn run svelte-u9jejs" id="btn-run" title="Start simulation">▶ Run</button></div> <button class="btn reset svelte-u9jejs" id="btn-reset" title="Reset simulation to initial state">↺ Reset Simulation</button></div></div><!----> <div class="legend-panel svelte-unfcs3" aria-label="Atom and Neutron Legend"><div class="legend-header svelte-unfcs3">LEGEND</div> <div class="legend-group svelte-unfcs3"><div class="group-label svelte-unfcs3">Neutrons</div> <div class="legend-row svelte-unfcs3"><div class="swatch neutron fast svelte-unfcs3"></div> <span class="label svelte-unfcs3">Fast</span></div> <div class="legend-row svelte-unfcs3"><div class="swatch neutron thermal svelte-unfcs3"></div> <span class="label svelte-unfcs3">Thermal (Heat)</span></div></div> <div class="legend-group svelte-unfcs3"><div class="group-label svelte-unfcs3">Atoms</div> <div class="atom-list svelte-unfcs3"><!--[--><!--]--></div></div></div><!----> <!--[-1--><!--]--> <div class="hud-neutrons svelte-1c3yjpf" aria-label="Active neutrons"><span class="hud-label svelte-1c3yjpf">NEUTRONS</span> <span class="hud-value svelte-1c3yjpf">0</span></div></div><!----></div></div><!--]--><!----><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_12uoyuz = {
+						base: new URL("..", location).pathname.slice(0, -1)
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../_app/immutable/entry/start.CrAsjx9z.js"),
+						import("../_app/immutable/entry/app.Dl8bkqO-.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 3],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>
