@@ -85,7 +85,7 @@ const NEUTRON_THERMAL_SPEED = 1.4;
 
 const TRAIL_MAX = 20;
 const NEUTRON_MAX = 3000;
-const PRODUCT_MAX = 40;
+const PRODUCT_MAX = 100;
 
 // ─────────────────────────────────────────────────────────────
 // Utils
